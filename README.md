@@ -16,7 +16,7 @@
 - 💼 I am also working as an **Engineer Intern at South Asia Textiles**, focusing on IT infrastructure, Cloud Computing, and System Administration.
 - 🌱 I’m currently advancing my skills in **Flutter, Dart, Machine Learning (Regression & Classification), and Azure Cloud**.
 - 💬 Ask me about **App Development, Machine Learning implementation, or Computer Networking!**
-- 📫 How to reach me: You can connect with me on LinkedIn (link below).
+- 📫 How to reach me: You can connect with me on LinkedIn or drop me an email (links below).
 - ⚡ Fun fact: I enjoy blending software engineering with hardware and network administration!
 
 ---
@@ -47,34 +47,19 @@ A comprehensive mobile application built to support farmers, featuring:
 ### 🛠️ Languages and Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=flutter,dart,python,azure,github,vscode,androidstudio,postman,windows,linux&perline=10" alt="My Skills" />
+  <img src="https://skillicons.dev/icons?i=flutter,dart,python,azure,github,vscode,androidstudio,postman,windows,linux,git,bash&perline=12" alt="My Skills" />
 </p>
-
----
-
-### 📊 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Hashantha6217&show_icons=true&theme=radium&hide_border=true" alt="Hashantha's GitHub stats" height="192"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hashantha6217&layout=compact&theme=radium&hide_border=true" alt="Top Languages" height="192"/>
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Hashantha6217&theme=radium&hide_border=true" alt="GitHub Streak" />
-</div>
 
 ---
 
 ### 🤝 Connect with me
 
 <p align="center">
-<a href="https://linkedin.com/in/hashantha" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" /></a>
-<a href="mailto:your.email@example.com" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/gmail.svg" alt="Email" height="30" width="40" /></a>
-</p>
-
-<p align="center">
-  <!-- Profile visitor counter -->
-  <img src="https://profile-counter.glitch.me/Hashantha6217/count.svg" alt="Profile Views" />
+  <a href="https://www.linkedin.com/in/hashantha-dhananjaya-dissanayake-2645b1344/" target="blank">
+    <img align="center" src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="mailto:hashandhana6217@gmail.com" target="blank">
+    <img align="center" src="https://skillicons.dev/icons?i=gmail" alt="Email" />
+  </a>
 </p>
